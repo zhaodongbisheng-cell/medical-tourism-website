@@ -619,7 +619,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ language }) => {
                       marginTop: '1rem'
                     }}>
                       {contactSubmissions.map(submission => (
-                        <div key={submission._id} style={{ 
+                        <div key={submission.id} style={{ 
                           padding: '1.5rem', 
                           border: '1px solid #ddd', 
                           borderRadius: '8px',
@@ -634,7 +634,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ language }) => {
                             <div>
                               <select
                                 value={submission.status}
-                                onChange={(e) => updateContactStatus(submission._id, e.target.value as 'pending' | 'processed')}
+                                onChange={(e) => updateContactStatus(submission.id, e.target.value as 'pending' | 'processed')}
                                 style={{ 
                                   padding: '0.5rem', 
                                   borderRadius: '4px',
@@ -649,7 +649,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ language }) => {
                           <p>{submission.message}</p>
                           <div style={{ marginTop: '1rem', textAlign: 'right' }}>
                             <button
-                              onClick={() => deleteContactSubmission(submission._id)}
+                              onClick={() => deleteContactSubmission(submission.id)}
                               style={{
                                 padding: '0.5rem 1rem',
                                 backgroundColor: '#dc3545',
@@ -683,7 +683,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ language }) => {
                       marginTop: '1rem'
                     }}>
                       {partnerApplications.map(application => (
-                        <div key={application._id} style={{ 
+                        <div key={application.id} style={{ 
                           padding: '1.5rem', 
                           border: '1px solid #ddd', 
                           borderRadius: '8px',
@@ -701,7 +701,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ language }) => {
                               <select
                                 value={application.status}
                                 onChange={(e) => updateApplicationStatus(
-                                  application._id, 
+                                  application.id, 
                                   e.target.value as 'pending' | 'reviewed' | 'approved' | 'rejected'
                                 )}
                                 style={{ 
@@ -723,7 +723,7 @@ const AdminPage: React.FC<AdminPageProps> = ({ language }) => {
                           </div>
                           <div style={{ marginTop: '1rem', textAlign: 'right' }}>
                             <button
-                              onClick={() => deletePartnerApplication(application._id)}
+                              onClick={() => deletePartnerApplication(application.id)}
                               style={{
                                 padding: '0.5rem 1rem',
                                 backgroundColor: '#dc3545',
