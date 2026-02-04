@@ -85,25 +85,25 @@ const WorkWithUsPage: React.FC<WorkWithUsPageProps> = ({ language }) => {
             <div className="feature-card">
               <div className="feature-icon">🌍</div>
               <h3>{t.workWithUs.benefit1}</h3>
-              <p>Gain access to our extensive network of patients seeking medical treatments abroad.</p>
+              <p>{t.workWithUs.benefit1Desc}</p>
             </div>
             
             <div className="feature-card">
               <div className="feature-icon">📈</div>
               <h3>{t.workWithUs.benefit2}</h3>
-              <p>Increase your visibility among potential international patients through our platform.</p>
+              <p>{t.workWithUs.benefit2Desc}</p>
             </div>
             
             <div className="feature-card">
               <div className="feature-icon">📋</div>
               <h3>{t.workWithUs.benefit3}</h3>
-              <p>Streamline your patient referral process with our easy-to-use management tools.</p>
+              <p>{t.workWithUs.benefit3Desc}</p>
             </div>
             
             <div className="feature-card">
               <div className="feature-icon">📣</div>
               <h3>{t.workWithUs.benefit4}</h3>
-              <p>Receive marketing support and take advantage of promotional opportunities.</p>
+              <p>{t.workWithUs.benefit4Desc}</p>
             </div>
           </div>
         </div>
@@ -120,25 +120,25 @@ const WorkWithUsPage: React.FC<WorkWithUsPageProps> = ({ language }) => {
             <div className="feature-card">
               <div className="feature-icon">1️⃣</div>
               <h3>{t.workWithUs.step1}</h3>
-              <p>Complete our online application form with your healthcare facility details.</p>
+              <p>{t.workWithUs.step1Desc}</p>
             </div>
             
             <div className="feature-card">
               <div className="feature-icon">2️⃣</div>
               <h3>{t.workWithUs.step2}</h3>
-              <p>Our team reviews your application and assesses your eligibility.</p>
+              <p>{t.workWithUs.step2Desc}</p>
             </div>
             
             <div className="feature-card">
               <div className="feature-icon">3️⃣</div>
               <h3>{t.workWithUs.step3}</h3>
-              <p>We conduct a quality assessment to ensure you meet our standards.</p>
+              <p>{t.workWithUs.step3Desc}</p>
             </div>
             
             <div className="feature-card">
               <div className="feature-icon">4️⃣</div>
               <h3>{t.workWithUs.step4}</h3>
-              <p>Once approved, you become part of our trusted network of providers.</p>
+              <p>{t.workWithUs.step4Desc}</p>
             </div>
           </div>
         </div>
@@ -155,7 +155,7 @@ const WorkWithUsPage: React.FC<WorkWithUsPageProps> = ({ language }) => {
             {/* 提交成功消息 */}
             {submitSuccess && (
               <div style={{ padding: '1rem', backgroundColor: '#d4edda', color: '#155724', borderRadius: '8px', marginBottom: '1rem' }}>
-                Application submitted successfully!
+                {t.workWithUs.formSuccess}
               </div>
             )}
             
@@ -260,7 +260,7 @@ const WorkWithUsPage: React.FC<WorkWithUsPageProps> = ({ language }) => {
       <section style={{ padding: '4rem 0', textAlign: 'center' }}>
         <div className="container">
           <h2>{t.workWithUs.contactUs}</h2>
-          <p>If you have any questions about partnering with us, please don't hesitate to contact our team.</p>
+          <p>{t.workWithUs.contactDesc}</p>
           <a href="mailto:partners@medglobal.com" className="btn btn-secondary">
             {t.workWithUs.contactUs}
           </a>

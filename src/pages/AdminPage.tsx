@@ -618,13 +618,19 @@ const AdminPage: React.FC<AdminPageProps> = ({ language }) => {
                       gap: '1rem',
                       marginTop: '1rem'
                     }}>
-                      {contactSubmissions.map(submission => (
-                        <div key={submission.id} style={{ 
-                          padding: '1.5rem', 
-                          border: '1px solid #ddd', 
-                          borderRadius: '8px',
-                          backgroundColor: '#f9f9f9'
-                        }}>
+                    {contactSubmissions.map((submission) => (
+  <div 
+    key={submission.id} 
+    style={{ 
+      padding: '1.5rem', 
+      border: '1px solid #ddd', 
+      borderRadius: '8px', 
+      backgroundColor: submission.status === 'processed' ? '#f8fff8' : '#f9f9f9',
+      borderLeft: submission.status === 'processed' ? '4px solid #28a745' : '4px solid #6c757d',
+      marginBottom: '1rem',
+      transition: 'all 0.3s ease'
+    }}
+  >
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1rem' }}>
                             <div>
                               <h3>{submission.subject}</h3>
@@ -687,7 +693,14 @@ const AdminPage: React.FC<AdminPageProps> = ({ language }) => {
                           padding: '1.5rem', 
                           border: '1px solid #ddd', 
                           borderRadius: '8px',
-                          backgroundColor: '#f9f9f9'
+                          backgroundColor: application.status === 'approved' ? '#f8fff8' : 
+                                          application.status === 'rejected' ? '#fff8f8' : 
+                                          application.status === 'reviewed' ? '#f8f9ff' : '#f9f9f9',
+                          borderLeft: application.status === 'approved' ? '4px solid #28a745' : 
+                                      application.status === 'rejected' ? '4px solid #dc3545' : 
+                                      application.status === 'reviewed' ? '4px solid #17a2b8' : '4px solid #6c757d',
+                          marginBottom: '1rem',
+                          transition: 'all 0.3s ease'
                         }}>
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1rem' }}>
                             <div>

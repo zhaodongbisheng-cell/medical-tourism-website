@@ -15,6 +15,7 @@ export const translations = {
       english: 'English',
       korean: '한국어'
     },
+
     hero: {
       title: 'Welcome to MED GLOBLE',
       subtitle: 'Your gateway to quality healthcare in China',
@@ -254,14 +255,22 @@ export const translations = {
       subtitle: 'Join our network of healthcare providers and partners',
       benefits: 'Benefits of Partnering with Us',
       benefit1: 'Access to a global network of patients',
+      benefit1Desc: 'Gain access to our extensive network of patients seeking medical treatments abroad.',
       benefit2: 'Increased visibility for your healthcare services',
+      benefit2Desc: 'Increase your visibility among potential international patients through our platform.',
       benefit3: 'Streamlined patient referrals and management',
+      benefit3Desc: 'Streamline your patient referral process with our easy-to-use management tools.',
       benefit4: 'Marketing support and promotional opportunities',
+      benefit4Desc: 'Receive marketing support and take advantage of promotional opportunities.',
       howItWorks: 'How It Works',
       step1: 'Submit your application',
+      step1Desc: 'Complete our online application form with your healthcare facility details.',
       step2: 'Our team reviews your profile',
+      step2Desc: 'Our team reviews your application and assesses your eligibility.',
       step3: 'We conduct a quality assessment',
+      step3Desc: 'We conduct a quality assessment to ensure you meet our standards.',
       step4: 'You become part of our network',
+      step4Desc: 'Once approved, you become part of our trusted network of providers.',
       applyNow: 'Apply Now',
       contactUs: 'Contact Us',
       facilityName: 'Facility Name',
@@ -270,7 +279,9 @@ export const translations = {
       phone: 'Phone',
       country: 'Country',
       selectCountry: 'Select Country',
-      servicesOffered: 'Services Offered'
+      servicesOffered: 'Services Offered',
+      formSuccess: 'Application submitted successfully!',
+      contactDesc: 'If you have any questions about partnering with us, please don\'t hesitate to contact our team.'
     },
     about: {
       subtitle: 'Learn more about our mission and values',
@@ -369,6 +380,7 @@ export const translations = {
       english: 'English',
       korean: '한국어'
     },
+
     hero: {
       title: '欢迎来到美德环球',
       subtitle: '您通往中国优质医疗保健的门户',
@@ -608,14 +620,22 @@ export const translations = {
       subtitle: '加入我们的医疗保健提供者和合作伙伴网络',
       benefits: '与我们合作的好处',
       benefit1: '进入全球患者网络',
+      benefit1Desc: '获得我们广泛的寻求海外医疗治疗的患者网络。',
       benefit2: '提高您的医疗服务知名度',
+      benefit2Desc: '通过我们的平台提高您在潜在国际患者中的知名度。',
       benefit3: '简化患者转诊和管理',
+      benefit3Desc: '使用我们易于使用的管理工具简化患者转诊流程。',
       benefit4: '营销支持和推广机会',
+      benefit4Desc: '获得营销支持并利用促销机会。',
       howItWorks: '如何运作',
       step1: '提交您的申请',
+      step1Desc: '填写我们的在线申请表，提供您的医疗机构详情。',
       step2: '我们的团队审核您的资料',
+      step2Desc: '我们的团队会审核您的申请并评估您的资格。',
       step3: '我们进行质量评估',
+      step3Desc: '我们进行质量评估，确保您符合我们的标准。',
       step4: '您成为我们网络的一部分',
+      step4Desc: '一旦获得批准，您将成为我们值得信赖的提供商网络的一部分。',
       applyNow: '立即申请',
       contactUs: '联系我们',
       facilityName: '机构名称',
@@ -624,7 +644,9 @@ export const translations = {
       phone: '电话',
       country: '国家',
       selectCountry: '选择国家',
-      servicesOffered: '提供的服务'
+      servicesOffered: '提供的服务',
+      formSuccess: '申请提交成功！',
+      contactDesc: '如果您对与我们合作有任何疑问，请随时联系我们的团队。'
     },
     about: {
       subtitle: '了解我们的使命和价值观',
@@ -723,6 +745,7 @@ export const translations = {
       english: 'English',
       korean: '한국어'
     },
+
     hero: {
       title: 'MED GLOBLE에 오신 것을 환영합니다',
       subtitle: '중국 고품질 의료 서비스를 위한 게이트웨이',
@@ -962,14 +985,22 @@ export const translations = {
       subtitle: '의료 제공자 및 파트너 네트워크에 가입하세요',
       benefits: '우리와 협력하는 이점',
       benefit1: '전 세계 환자 네트워크에 액세스',
+      benefit1Desc: '해외 의료 치료를 찾는 환자의 광범위한 네트워크에 접근하세요.',
       benefit2: '의료 서비스 대한 가시성 향상',
+      benefit2Desc: '우리 플랫폼을 통해 잠재적인 국제 환자들 사이에서 가시성을 높이세요.',
       benefit3: '간소화된 환자 추천 및 관리',
+      benefit3Desc: '사용하기 쉬운 관리 도구로 환자 의뢰 프로세스를 간소화하세요.',
       benefit4: '마케팅 지원 및 홍보 기회',
+      benefit4Desc: '마케팅 지원을 받고 프로모션 기회를 활용하세요.',
       howItWorks: '작동 방식',
       step1: '신청서 제출',
+      step1Desc: '의료 기관 세부 정보로 온라인 신청서를 작성하세요.',
       step2: '팀이 프로필 검토',
+      step2Desc: '우리 팀이 귀하의 신청을 검토하고 자격을 평가합니다.',
       step3: '품질 평가 수행',
+      step3Desc: '귀하가 우리 기준을 충족하는지 확인하기 위해 품질 평가를 수행합니다.',
       step4: '네트워크 일원이 됨',
+      step4Desc: '승인되면 신뢰할 수 있는 제공업체 네트워크의 일원이 됩니다.',
       applyNow: '지금 신청',
       contactUs: '연락하기',
       facilityName: '시설 이름',
@@ -978,7 +1009,9 @@ export const translations = {
       phone: '전화',
       country: '국가',
       selectCountry: '국가 선택',
-      servicesOffered: '제공되는 서비스'
+      servicesOffered: '제공되는 서비스',
+      formSuccess: '신청이 성공적으로 제출되었습니다!',
+      contactDesc: '우리와 협력하는 데 대한 질문이 있으시면 언제든지 팀에 문의하세요.'
     },
     about: {
       subtitle: '우리의 미션과 가치관에 대해 자세히 알아보세요',
